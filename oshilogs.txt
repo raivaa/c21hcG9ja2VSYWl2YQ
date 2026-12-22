@@ -12,41 +12,37 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Raiva =====
-[1]Raiva       |09:51:02 | 21-12-2026| login OK @raivamelany | score=4760 rank=937
-[1]Raiva       |09:51:02 | 21-12-2026| serverTime=2026-12-21T09:51:01.000Z local=2026-12-21T09:51:02.084Z
+[1]Raiva       |09:39:15 | 22-12-2026| login OK @raivamelany | score=4810 rank=910
+[1]Raiva       |09:39:15 | 22-12-2026| serverTime=2026-12-22T09:39:15.000Z local=2026-12-22T09:39:15.531Z
 --> [1]Raiva menjalankan: Claim Daily
-[1]Raiva       |09:51:03 | 21-12-2026| daily: OK +10 poin score=4770
---> [1]Raiva menjalankan: Auto All Tasks (4 pending)
-[1]Raiva       |09:51:05 | 21-12-2026| [1/4] f3996e0e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"f3996e0e-e542-46c2-8c01-8c0f9c5d05e4","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213493357284285 | proof=https://x.com/raivamelany/status/2134949419453265256
-[1]Raiva       |09:51:05 | 21-12-2026| delay 10s...
-[1]Raiva       |09:51:16 | 21-12-2026| [2/4] d2d7bf08 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"f3996e0e-e542-46c2-8c01-8c0f9c5d05e4","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213493357284285 | proof=https://x.com/raivamelany/status/2134949295289803717
-[1]Raiva       |09:51:16 | 21-12-2026| delay 10s...
-[1]Raiva       |09:51:28 | 21-12-2026| [3/4] 97b8e7fc (repost) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"f3996e0e-e542-46c2-8c01-8c0f9c5d05e4","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213493357284285
-[1]Raiva       |09:51:28 | 21-12-2026| delay 10s...
-[1]Raiva       |09:51:39 | 21-12-2026| [4/4] 6369a504 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"f3996e0e-e542-46c2-8c01-8c0f9c5d05e4","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213493357284285 | proof=https://x.com/raivamelany/status/2134949627798950295
-[1]Raiva       |09:51:39 | 21-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Raiva       |09:51:41 | 21-12-2026| [1/1] f3996e0e (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"f3996e0e-e542-46c2-8c01-8c0f9c5d05e4","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2134933572842852 | proof=https://x.com/raivamelany/status/2134949386345168222
+[1]Raiva       |09:39:17 | 22-12-2026| daily: OK +10 poin score=4820
+--> [1]Raiva menjalankan: Auto All Tasks (2 pending)
+[1]Raiva       |09:39:18 | 22-12-2026| [1/2] e5d70706 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e5d70706-ab7b-4e42-807c-a888aed97f45","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213521601612083 | proof=https://x.com/raivamelany/status/2135308614735746758
+[1]Raiva       |09:39:18 | 22-12-2026| delay 10s...
+[1]Raiva       |09:39:30 | 22-12-2026| [2/2] 157f6c52 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e5d70706-ab7b-4e42-807c-a888aed97f45","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213521601612083 | proof=https://x.com/raivamelany/status/2135308939935213654
+[1]Raiva       |09:39:30 | 22-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Raiva       |09:39:31 | 22-12-2026| [1/1] e5d70706 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"e5d70706-ab7b-4e42-807c-a888aed97f45","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2135216016120836 | proof=https://x.com/raivamelany/status/2135308677947314096
 --> [1]Raiva menjalankan: Watch Anime
-[1]Raiva       |09:51:42 | 21-12-2026| watch: semua video sudah completed
+[1]Raiva       |09:39:31 | 22-12-2026| watch: semua video sudah completed
 --> [1]Raiva menjalankan: Read Article
-[1]Raiva       |09:51:43 | 21-12-2026| news: 38/38 artikel selesai dibaca
-[1]Raiva       |09:51:44 | 21-12-2026| mint eligibility: {"userId":"1714837464026902528","wallet":{"state":"registered","ready":true},"youtube":{"url":"","status":"unsubmitted","revision":"","submittedAt":null,"reviewedAt":null,"note":"","checkedAt":null,"a
-[1]Raiva       |09:51:44 | 21-12-2026| news: semua artikel sudah dibaca
+[1]Raiva       |09:39:33 | 22-12-2026| news: 38/38 artikel selesai dibaca
+[1]Raiva       |09:39:33 | 22-12-2026| mint eligibility: {"userId":"1714837464026902528","wallet":{"state":"registered","ready":true},"youtube":{"url":"","status":"unsubmitted","revision":"","submittedAt":null,"reviewedAt":null,"note":"","checkedAt":null,"a
+[1]Raiva       |09:39:33 | 22-12-2026| news: semua artikel sudah dibaca
 --> [1]Raiva menjalankan: Quiz Anime
 --> [1]Raiva menjalankan: Music Missions (realtime, bisa lama!)
-[1]Raiva       |09:51:45 | 21-12-2026| music: kedua misi sudah tercapai, stop
-[1]Raiva       |09:51:46 | 21-12-2026| mission music-listens-10: sudah diklaim
-[1]Raiva       |09:51:46 | 21-12-2026| mission music-minutes-30: sudah diklaim
-[1]Raiva       |09:51:46 | 21-12-2026| mission anime-completed-3: sudah diklaim
+[1]Raiva       |09:39:35 | 22-12-2026| music: kedua misi sudah tercapai, stop
+[1]Raiva       |09:39:35 | 22-12-2026| mission music-listens-10: sudah diklaim
+[1]Raiva       |09:39:35 | 22-12-2026| mission music-minutes-30: sudah diklaim
+[1]Raiva       |09:39:35 | 22-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Raiva menjalankan: Claim Missions
-[1]Raiva       |09:51:46 | 21-12-2026| mission music-listens-10: sudah diklaim
-[1]Raiva       |09:51:46 | 21-12-2026| mission music-minutes-30: sudah diklaim
-[1]Raiva       |09:51:46 | 21-12-2026| mission anime-completed-3: sudah diklaim
+[1]Raiva       |09:39:35 | 22-12-2026| mission music-listens-10: sudah diklaim
+[1]Raiva       |09:39:35 | 22-12-2026| mission music-minutes-30: sudah diklaim
+[1]Raiva       |09:39:35 | 22-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Raiva menjalankan: Check Eligibility
 
 --- eligibility [1]Raiva ---
-  @raivamelany | score=4760 rank=937
-  tasks    [#######-------------] 2/6
+  @raivamelany | score=4810 rank=910
+  tasks    [##########----------] 2/4
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -57,17 +53,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Raiva menjalankan: Read Manga
-[1]Raiva       |09:51:48 | 21-12-2026| manga: 0/13 chapter belum completed
+[1]Raiva       |09:39:38 | 22-12-2026| manga: 0/13 chapter belum completed
 --> [1]Raiva menjalankan: Get Gift
-[1]Raiva       |09:51:50 | 21-12-2026| gift: 3/12 belum diterima
-[1]Raiva       |09:51:51 | 21-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Raiva       |09:51:54 | 21-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Raiva       |09:51:56 | 21-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Raiva       |09:39:40 | 22-12-2026| gift: 3/12 belum diterima
+[1]Raiva       |09:39:41 | 22-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Raiva       |09:39:43 | 22-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Raiva       |09:39:46 | 22-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Raiva menjalankan: Setup Profile
-[1]Raiva       |09:51:59 | 21-12-2026| profile: bio="https://x.com/raivamelany" fav=mony rewardAt=1791686750
-[1]Raiva       |09:51:59 | 21-12-2026| profile: bonus sudah diklaim, skip
+[1]Raiva       |09:39:49 | 22-12-2026| profile: bio="https://x.com/raivamelany" fav=mony rewardAt=1791686750
+[1]Raiva       |09:39:49 | 22-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Raiva menjalankan: Bind Wallet
-[1]Raiva       |09:51:59 | 21-12-2026| wallet: sudah terikat aG8wBA1TCd... (solana)
+[1]Raiva       |09:39:49 | 22-12-2026| wallet: sudah terikat aG8wBA1TCd... (solana)
 
 == RINGKASAN ==
-- Raiva: daily=claimed | tasks OK 5/5 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Raiva: daily=claimed | tasks OK 3/3 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
